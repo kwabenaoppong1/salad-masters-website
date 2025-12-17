@@ -1,0 +1,29 @@
+html {
+  color-scheme: light dark;
+}
+body {
+  color: #213547;
+  background-color: rgba(255, 255, 255, 0.87);
+}
+
+@media (prefers-color-scheme: light) {
+  a:visited {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #213547;
+    background-color: #242424;
+  }
+  a:visited {
+    color: #747bff;
+  }
+  button {
+    background-color: #1e1e1e;
+  }
+}
